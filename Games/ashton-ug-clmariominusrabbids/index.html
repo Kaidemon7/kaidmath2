@@ -1,0 +1,25 @@
+<!-- Ultimate Game Stash file--><!-- For the regularly updating doc go to https://docs.google.com/document/d/1_FmH3BlSBQI7FGgAQL59-ZPe8eCxs35wel6JUyVaG8Q/ --><!--this is a mario themed strategy game. Uses jsdelivr and raw.githubusercontent--><!DOCTYPE html><html lang="en-us"><head><title>Home | Compass</title>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    
+    
+    <link rel="stylesheet" href="TemplateData/style.css">
+    <script src="TemplateData/UnityProgress.js"></script>
+    <script src="Build/UnityLoader.js"></script>
+    <script>
+      var unityInstance = UnityLoader.instantiate("unityContainer", "https://cdn.jsdelivr.net/gh/Stinkalistic/junk@main/mariominusrabbids/Build/Warts%20turn%20based%20revenge_WEBGL.json", {onProgress: UnityProgress});
+    </script>
+  <link rel="icon" href="_vendor/82e3c4ac2e7208aea8e85ba6ab8bf0e437028a4937c36c359749e97bd5c3471e.png"></head>
+  <body>
+    <div class="webgl-content">
+      <div id="unityContainer" style="width: 960px; height: 600px"></div>
+      <div class="footer">
+        <div class="webgl-logo"></div>
+        <div class="fullscreen" onclick="unityInstance.SetFullscreen(1)"></div>
+        <div class="title">Wart's Turn-Based Revenge</div>
+      </div>
+    </div>
+  
+
+<script async src="_vendor/827f9ea7014440c0324b8f7391325263e86886608cc32312109af0ab89a3c0ea.js"></script>
+</body></html>

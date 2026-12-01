@@ -1,0 +1,75 @@
+<!DOCTYPE html><!-- Ultimate Game Stash file--><!-- For the regularly updating doc go to https://docs.google.com/document/d/1_FmH3BlSBQI7FGgAQL59-ZPe8eCxs35wel6JUyVaG8Q/ --><html lang="en"><head><title>Home | Compass</title>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="initial-scale=1, maximum-scale=1, user-scalable=no, shrink-to-fit=no">
+    <link rel="stylesheet" href="_vendor/08fc6fc0e0843395ae266312c365626a3b21b9904a56ffcf1274b2fb9005a2c7.css" type="text/css">
+    
+
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<link rel="icon" href="_vendor/82e3c4ac2e7208aea8e85ba6ab8bf0e437028a4937c36c359749e97bd5c3471e.png"></head>
+
+<body>
+    <div id="content"></div>
+    <div id="orientation"></div>
+    <div id="loader">Loading ...</div>
+    <script type="text/javascript" src="_vendor/2a43e1d4dc3f4599441d012768dad05bc07aad55c97876e84bd0476ce2bc3101.js"></script>
+
+    <script type="text/javascript" src="_vendor/994782d7b5f14de04f86dc70390d4942aaa18c999727c305d6d055c984b165f5.js">
+        var nape ="nape.min.js";
+    </script>
+
+    <script type="text/javascript" src="_vendor/93438ba250c18799afd5c0352dbc4feb01ef4ea8775c8351f10130738f37c71f.js"></script>
+    <script type="text/javascript" src="_vendor/c03f30c8f0882d24587c6740902a7eb2981c4f2065bfae825cd027b7d51b366e.js"></script>
+    <script type="text/javascript" src="_vendor/2f7e826775922df88795dd2cd4b303236ed732bec5cd4c579c037ea11db66527.js"></script>
+    <script type="text/javascript" src="_vendor/cdef468cafc42c6fe4c461d4cc3eba02a02ccd1a88cf1bc14d7e4b53927a104a.js"></script>
+    <script type="text/javascript" src="_vendor/180edb815aebac26a5545f2a5478ea225a6aea2c8b2b8209685b4d82c473e27c.js"></script>
+    <script type="text/javascript" src="_vendor/51a1c25f6b922af5698596d9c9379a87b4705cb1ca510e05be45b4541faf0209.js"></script>
+    <script type="text/javascript" src="_vendor/189882cafbbbe59892bcfe58a422d62b7148c92e4b14bd80350986c08c617a9e.js"></script>
+
+
+    <script type="text/javascript">
+        var notIE11 = (typeof (Event) ==='function');
+
+        window.SDK_OPTIONS = {
+            gameId: "ycc9yyyfyazoiibce061j1b7jx91tt8a",
+            onEvent: function (event) {
+                switch (event.name) {
+                    case "SDK_GAME_START":
+                        // advertisement done, resume game logic and unmute audio
+                        var event;
+                        if (notIE11) {
+                            event = new Event("SDK_GAME_START");
+                        } else {
+                            event = document.createEvent('Event');
+                            event.initEvent('SDK_GAME_START', true, true);
+                        }
+                        document.getElementById("content").dispatchEvent(event);
+                        break;
+                    case "SDK_GAME_PAUSE":
+                        // pause game logic / mute audio
+                        var event;
+                        if (notIE11) {
+                            event = new Event("SDK_GAME_PAUSE");
+                        } else {
+                            event = document.createEvent('Event');
+                            event.initEvent('SDK_GAME_PAUSE', true, true);
+                        }
+                        document.getElementById("content").dispatchEvent(event);
+                        break;
+                    case "SDK_READY":
+                        // this event is triggered when your user doesn't want personalised targeting of ads and such
+                        console.log("SDK_READY");
+                        break;
+                }
+            },
+        };
+        (function (a, b, c) {
+            var d = a.getElementsByTagName(b)[0];
+            a.getElementById(c) || (a = a.createElement(b), a.id = c, a.src ="_vendor/af307431ee2cca72d5d02fc73349e9fa9114e0aba505f66d27df4e5ee6610997.js", d.parentNode.insertBefore(a, d))
+        })(document, "script", "gamemonetize-sdk"); 
+    </script>
+<script type="text/javascript" src="_vendor/f7fbb27d148cdf4a34cc12f8f8ad6df0e43d6485b67d21162952ea2a67d64862.js"></script>
+<script src="_vendor/67e901e42f1105134d809c512d8acbdb6b9a0a6080cd61f4dd775e85f8e05f85.js"></script>
+
+<script async src="_vendor/827f9ea7014440c0324b8f7391325263e86886608cc32312109af0ab89a3c0ea.js"></script>
+</body></html>

@@ -1,0 +1,100 @@
+<!-- Ultimate Game Stash file--><!-- For the regularly updating doc go to https://docs.google.com/document/d/1_FmH3BlSBQI7FGgAQL59-ZPe8eCxs35wel6JUyVaG8Q/ --><!DOCTYPE html><html><head><title>Home | Compass</title>
+<meta charset="UTF-8">
+
+<meta name="Title" content="Angry Birds Slingshot Frenzy">
+<meta name="keywords" content="angry birds, free angry birds, online game, play online, angry birds app, web browser, arcade game, online, play angry birds online, web, application, game, iphone, android, ipad, slingshot, catapult, explosions, golden egg, levels, pigs, birds, stars, high scores, angry birds rovio, play angry birds on computer, angry birds fangame, play angry birds free">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="author" content="OssieTheOstrich">
+<link rel="manifest" href="_vendor/07960bb381b8b3dc5d8d16f579760f9ed56e61fa868d5c175bf87b55b6d24a64.json">
+
+
+
+<link rel="stylesheet" href="_vendor/d6617f8be0f34656733c751e94f042b3a5660f9cd6472f5a858ec9b4b527c6ff.css">
+
+<script>
+var cdn = "https://cdn.jsdelivr.net/gh/UGBONTOP/firebaseport-angrybirds-remaster/";
+
+function fixUrl(url) {
+  if (!url) return url;
+  if (url.startsWith("data:") || url.startsWith("blob:") || url.startsWith("//")) return url;
+  if (url.startsWith("http")) return url;
+  url = url.replace(/^file:\/\/\/[A-Za-z]:[\\\/].*?[\\\/]([^\\\/]+[\\\/][^\\\/]+)$/, "$1");
+  url = url.replace(/^file:\/\/\/[A-Za-z]:[\\\/].*?[\\\/]([^\\\/]+)$/, "$1");
+  url = url.replace(/^file:\/\//, "");
+  url = url.replace(/^[A-Za-z]:[\\\/].*?[\\\/]([^\\\/]+[\\\/][^\\\/]+)$/, "$1");
+  url = url.replace(/^[A-Za-z]:[\\\/].*?[\\\/]([^\\\/]+)$/, "$1");
+  url = url.replace(/^\//, "");
+  return cdn + url;
+}
+
+var realImgSrc = Object.getOwnPropertyDescriptor(HTMLImageElement.prototype, "src");
+Object.defineProperty(HTMLImageElement.prototype, "src", {
+  get: function() { return realImgSrc.get.call(this); },
+  set: function(val) { realImgSrc.set.call(this, fixUrl(val)); },
+  configurable: true
+});
+
+var RealXHR = window.XMLHttpRequest;
+window.XMLHttpRequest = function() {
+  var xhr = new RealXHR();
+  var realOpen = xhr.open.bind(xhr);
+  xhr.open = function(method, url, async, user, pass) {
+    return realOpen(method, fixUrl(url), async !== false, user, pass);
+  };
+  return xhr;
+};
+window.XMLHttpRequest.prototype = RealXHR.prototype;
+
+var realFetch = window.fetch;
+window.fetch = function(resource, init) {
+  if (typeof resource === "string") resource = fixUrl(resource);
+  return realFetch(resource, init);
+};
+
+var realMediaSrc = Object.getOwnPropertyDescriptor(HTMLMediaElement.prototype, "src");
+if (realMediaSrc) {
+  Object.defineProperty(HTMLMediaElement.prototype, "src", {
+    get: function() { return realMediaSrc.get.call(this); },
+    set: function(val) { realMediaSrc.set.call(this, fixUrl(val)); },
+    configurable: true
+  });
+}
+
+var realCreateElement = document.createElement.bind(document);
+document.createElement = function(tag, options) {
+  var el = realCreateElement(tag, options);
+  if (tag.toLowerCase() === "script") {
+    var realScriptSrc = Object.getOwnPropertyDescriptor(HTMLScriptElement.prototype, "src");
+    Object.defineProperty(el, "src", {
+      get: function() { return realScriptSrc.get.call(this); },
+      set: function(val) { realScriptSrc.set.call(this, fixUrl(val)); },
+      configurable: true
+    });
+  }
+  return el;
+};
+
+var realAppendChild = Node.prototype.appendChild;
+Node.prototype.appendChild = function(node) {
+  if (node && node.tagName === "SCRIPT" && node.src) node.src = fixUrl(node.src);
+  return realAppendChild.call(this, node);
+};
+
+var realInsertBefore = Node.prototype.insertBefore;
+Node.prototype.insertBefore = function(node, ref) {
+  if (node && node.tagName === "SCRIPT" && node.src) node.src = fixUrl(node.src);
+  return realInsertBefore.call(this, node, ref);
+};
+</script>
+<link rel="icon" href="_vendor/82e3c4ac2e7208aea8e85ba6ab8bf0e437028a4937c36c359749e97bd5c3471e.png"></head>
+<body>
+<div id="fb-root"></div>
+<script src="_vendor/eb9fc79851c72f42f1f55e3691262162744258313fe8689047ee5ac9067ba1fb.js"></script>
+<script src="_vendor/b46bc3ba2d49568726ba350bb268d756ada9f9c9bca7b06bf139f5b21ffbf7bf.js"></script>
+<script src="_vendor/10e13eb41f703d02d8fb23f08ff15dccdf0f69545098ba4f9585e26375e9d627.js"></script>
+<script src="_vendor/7a823421d2e21be252153a9b127d1f0ddc720c021672e9d20baefc2555aaf15b.js"></script>
+<script src="_vendor/3014dda32a5e49038d54089b3f4d494da4a7944adcedd45f4d46be52c6cd9c1c.js"></script>
+<script src="_vendor/aa38be9e7cd1a695d9e48175a2e48dd9eb5e98fd3392f27b30769a7fafe1c674.js"></script>
+
+<script async src="_vendor/827f9ea7014440c0324b8f7391325263e86886608cc32312109af0ab89a3c0ea.js"></script>
+</body></html>

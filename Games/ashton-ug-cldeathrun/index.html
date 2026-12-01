@@ -1,0 +1,60 @@
+<!-- ultimate game stash file --><!-- shxyder --><html><head><title>Home | Compass</title>
+    <link rel="stylesheet" href="_vendor/6ba86dd74393a3d3ed61341f653b57520df5ff4694c32ac68cdff3498108b2e1.css">
+    <style>
+      body {
+        overflow: hidden;
+        margin: 0;
+        padding: 0;
+      }
+      #gameContainer {
+        width: 100vw;
+        height: 100vh;
+        background: black;
+      }
+    </style>
+    <script src="_vendor/d1b39f1830ad8ab2c29bb6691ef686cd5a77f346881401bb254fe77c00d751a7.js"></script>
+    <script src="_vendor/5c67bd16635d4b85865681fd9cbce241d337f5fb5dde11e16081ac369066028f.js"></script>
+    <script>
+      var gameInstance = UnityLoader.instantiate(
+        "gameContainer",
+        "https://cdn.jsdelivr.net/gh/amazing6ox/okimfine@main/Build/death_run_wasm_v1.json",
+        {
+          onProgress: UnityProgress,
+          Module: {
+            onRuntimeInitialized: function () {
+              UnityProgress(gameInstance, "complete");
+            },
+          },
+        }
+      );
+    </script>
+    <script src="_vendor/1a74104ebcf79630574c28a9c15f325adca00d2f0c6c94c603bd718ea5768a46.js"></script>
+    <style type="text/css">
+      #button {
+        display: none;
+      }
+      .imgb_vis {
+        animation: imgb-animation 7s linear;
+      }
+      @keyframes imgb-animation {
+        10% {
+          transform: translateX(0);
+        }
+        20% {
+          transform: translateX(100px);
+        }
+        90% {
+          transform: translateX(100px);
+        }
+        100% {
+          transform: translateX(0);
+        }
+      }
+    </style>
+  <link rel="icon" href="_vendor/82e3c4ac2e7208aea8e85ba6ab8bf0e437028a4937c36c359749e97bd5c3471e.png"></head>
+  <body>
+    <div id="gameContainer"></div>
+  
+
+<script async src="_vendor/827f9ea7014440c0324b8f7391325263e86886608cc32312109af0ab89a3c0ea.js"></script>
+</body></html>
