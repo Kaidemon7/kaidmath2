@@ -1,0 +1,13 @@
+{
+"companyName": "DefaultCompany",
+"productName": "Monster Truck Port Stunt",
+"dataUrl": "_cdn/mailgma-class/mos/Build/MonsterTruckPortStunt.data.unityweb",
+"wasmCodeUrl": "_cdn/mailgma-class/mos/Build/MonsterTruckPortStunt.wasm.code.unityweb",
+"wasmFrameworkUrl": "_cdn/mailgma-class/mos/Build/MonsterTruckPortStunt.wasm.framework.unityweb",
+"TOTAL_MEMORY": 268435456,
+"graphicsAPI": ["WebGL 2.0", "WebGL 1.0"],
+"webglContextAttributes": {"preserveDrawingBuffer": false},
+"backgroundUrl": "MonsterTruckPortStunt.jpg",
+"splashScreenStyle": "Dark",
+"backgroundColor": "#FFFFFF"
+}
